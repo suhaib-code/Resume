@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Suhaib Irfan - Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            padding: 40px;
+        }
+
+        .resume {
+            max-width: 1000px;
+            margin: auto;
+            background: #ffffff;
+            display: grid;
+            grid-template-columns: 32% 68%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* LEFT PANEL */
+        .left {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 30px;
+        }
+
+        .left h1 {
+            font-size: 26px;
+            margin-bottom: 5px;
+        }
+
+        .left h2 {
+            font-size: 14px;
+            font-weight: 400;
+            color: #cbd5f5;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #e5e7eb;
+        }
+
+        .section-title {
+            margin-top: 30px;
+            margin-bottom: 10px;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 5px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #1e293b;
+            padding: 6px 10px;
+            margin: 5px 5px 0 0;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .languages p, .links a {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #e5e7eb;
+            text-decoration: none;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        /* RIGHT PANEL */
+        .right {
+            padding: 35px;
+        }
+
+        .right section {
+            margin-bottom: 30px;
+        }
+
+        .right h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #0f172a;
+            border-left: 5px solid #2563eb;
+            padding-left: 10px;
+        }
+
+        .summary {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #374151;
+        }
+
+        .item {
+            margin-bottom: 15px;
+        }
+
+        .item h4 {
+            font-size: 16px;
+            color: #111827;
+        }
+
+        .item span {
+            font-size: 13px;
+            color: #6b7280;
+        }
+
+        .item p, .item li {
+            font-size: 14px;
+            color: #374151;
+            margin-top: 5px;
+            line-height: 1.5;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        @media (max-width: 768px) {
+            .resume {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- LEFT SECTION -->
+    <div class="left">
+        <h1>Suhaib Irfan</h1>
+        <h2>Full Stack Developer</h2>
+
+        <div class="contact">
+            <p>📍 Lucknow, India</p>
+            <p>📧 beingsuhaib145@gmail.com</p>
+            <p>📞 7523046280</p>
+        </div>
+
+        <div class="section-title">Skills</div>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React.js</span>
+            <span>Java</span>
+            <span>OOPs</span>
+            <span>SQL</span>
+            <span>MongoDB</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>Git</span>
+            <span>Spring Boot</span>
+        </div>
+
+        <div class="section-title">Languages</div>
+        <div class="languages">
+            <p>English – Advanced</p>
+            <p>Hindi – Advanced</p>
+            <p>Urdu – Advanced</p>
+        </div>
+
+        <div class="section-title">Links</div>
+        <div class="links">
+            <a href="https://suhaib-portfolio-sigma.vercel.app/" target="_blank">Portfolio Website</a><br>
+            <a href="https://github.com/suhaib-code" target="_blank">GitHub Profile</a>
+        </div>
+    </div>
+
+    <!-- RIGHT SECTION -->
+    <div class="right">
+
+        <section>
+            <h3>Profile Summary</h3>
+            <p class="summary">
+                Enthusiastic and motivated software developer with strong problem-solving abilities
+                and hands-on experience in full-stack web development. Adept at learning new
+                technologies quickly, collaborating in team environments, and delivering scalable,
+                high-quality solutions.
+            </p>
+        </section>
+
+        <section>
+            <h3>Professional Experience</h3>
+
+            <div class="item">
+                <h4>Software Development Intern – Kodnest Technologies</h4>
+                <span>Bengaluru | Nov 2025 – Present</span>
+                <p>
+                    Gained hands-on experience in Java, MySQL, frontend technologies, and manual
+                    testing while contributing to end-to-end project development.
+                </p>
+            </div>
+
+            <div class="item">
+                <h4>Full Stack Web Developer Intern – Pie Infocom Pvt. Ltd.</h4>
+                <span>Lucknow | May 2024 – Jul 2024</span>
+                <p>
+                    Worked on full-stack applications using MERN stack, implementing secure
+                    authentication, REST APIs, and responsive UI components.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Projects</h3>
+
+            <div class="item">
+                <h4>Airbnb Clone (MERN Stack)</h4>
+                <ul>
+                    <li>Built a full-stack booking platform with authentication and secure payments.</li>
+                    <li>Implemented RESTful APIs and responsive UI using React.js.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h4>Hospital Management System</h4>
+                <ul>
+                    <li>Developed scalable MERN-based system with automated scheduling.</li>
+                    <li>Reduced manual operations by nearly 60%.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h4>Personal Portfolio Website</h4>
+                <ul>
+                    <li>Designed a responsive portfolio using React, Tailwind CSS, and JavaScript.</li>
+                    <li>Integrated live project demos and GitHub repositories.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>Education</h3>
+
+            <div class="item">
+                <h4>Master of Computer Applications (MCA)</h4>
+                <span>Amity University | 2025 | CGPA: 7.67</span>
+            </div>
+
+            <div class="item">
+                <h4>B.Sc (Hons.)</h4>
+                <span>Integral University | 2022 | CGPA: 7.41</span>
+            </div>
+
+            <div class="item">
+                <h4>12th Grade</h4>
+                <span>St. Joseph Montessori School | 2019 | 66.6%</span>
+            </div>
+
+            <div class="item">
+                <h4>10th Grade</h4>
+                <span>Lucknow Public College | 2017 | 66.6%</span>
+            </div>
+        </section>
+
+        <section>
+            <h3>Certifications & Achievements</h3>
+            <ul>
+                <li>Meta Front-End Development – Coursera</li>
+                <li>Programming with JavaScript – Meta</li>
+                <li>React Basics – Meta</li>
+                <li>NPTEL Online Certification</li>
+                <li>Research Paper: Intrusion Detection System (ICDMIS 2025)</li>
+            </ul>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>
